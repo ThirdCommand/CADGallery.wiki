@@ -16,6 +16,3 @@ CADGallery is a place for engineers, architects, and game designers to upload pi
     * the like count is displayed for each project
 1. Production Readme (6/15)
 1. Hosting on Heroku (6/15)
-
-# Content
-picture albums of CAD projects
