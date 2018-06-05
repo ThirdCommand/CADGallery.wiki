@@ -5,10 +5,10 @@ CADGallery is a place for engineers, architects, and game designers to upload pi
     * Users can sign up, sign in, log out
     * Users can use a demo login to try the site
     * Users can't user certain features without logging in (uploading projects, liking projects)
-1. Content Creation (6/9)
+1. Projects/Galleries (6/9)
     * Users can upload projects
-1. Profile (6/9)
-    * Users have a public profile of their projects
+1. Comments (6/9)
+    * Users can comment on projects
 1. Search Content(6/11)
     * Users can search specific projects
 1. Likes (6/13)
