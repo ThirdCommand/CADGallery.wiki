@@ -17,6 +17,7 @@ CADGallery is a place for engineers, architects, and game designers to upload pi
 1. Production Readme (6/15)
 1. Hosting on Heroku (6/15)
 
+### All include
 Adequate styling
 Smooth, bug-free navigation
 Seeded with dummy users and projects
