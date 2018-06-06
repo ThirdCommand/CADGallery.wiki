@@ -11,6 +11,7 @@
 | session_token | string |not null, indexed, unique|
 | created_at    | date   | not null|
 |updated_at   | date| not null|
+
 users have many projects, and have many likes and comments through projects
 
 ## Projects
@@ -22,6 +23,7 @@ users have many projects, and have many likes and comments through projects
 | description         | string | not null | 
 | created_at | string| not null   |
 |updated_at   | date| not null |
+
 projects belong to a user and have many pictures, likes, and comments
 
 ## Pictures
@@ -33,6 +35,7 @@ projects belong to a user and have many pictures, likes, and comments
 | project_id      | string |not null, indexed, foreign key |
 | created_at    | date   |not null  |
 |updated_at   | date|not null |
+
 pictures belong to a project
 
 
@@ -45,6 +48,7 @@ pictures belong to a project
 |body|text|not null |
 | created_at    | date   | not null |
 |updated_at   | date|not null |
+
 belong to a project
 
 ## likes
@@ -55,5 +59,6 @@ belong to a project
 | project_id      | integer |  not null, indexed, foreign key          |
 | created_at    | date   |  not null|
 |updated_at   | date|not null |
+
 belong to a project
 
