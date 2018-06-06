@@ -49,7 +49,7 @@ pictures belong to a project
 | created_at    | date   | not null |
 |updated_at   | date|not null |
 
-belong to a project
+comments belong to a project
 
 ## likes
 | __column name__ | __data type__ | __details__ |
@@ -60,5 +60,5 @@ belong to a project
 | created_at    | date   |  not null|
 |updated_at   | date|not null |
 
-belong to a project
+likes belong to a project
 
