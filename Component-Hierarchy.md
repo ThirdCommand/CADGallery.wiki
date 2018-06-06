@@ -26,7 +26,7 @@
 
 ## Project Show
 
-
+[![Project_Show.png](https://s26.postimg.cc/8rns4v6m1/Project_Show.png)](https://postimg.cc/image/h9x897d4l/)
 
 ## Project Form
 
