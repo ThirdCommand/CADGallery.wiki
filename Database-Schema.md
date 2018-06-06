@@ -11,16 +11,18 @@
 | session_token | string |not null, indexed, unique|
 | created_at    | date   | not null|
 |updated_at   | date| not null|
+users have many projects, and have many likes and comments through projects
 
 ## Projects
 | __column name__ | __data type__ | __details__ |
 |-------------|------------|------------|
 | id          | integer    | not null, primary key|
-| owner_id   | string |not null, indexed, foreign key |
+| user_id   | string |not null, indexed, foreign key |
 | title      | string | not null   |
 | description         | string | not null | 
 | created_at | string| not null   |
 |updated_at   | date| not null |
+projects belong to a user and have many pictures, likes, and comments
 
 ## Pictures
 
@@ -31,6 +33,8 @@
 | project_id      | string |not null, indexed, foreign key |
 | created_at    | date   |not null  |
 |updated_at   | date|not null |
+pictures belong to a project
+
 
 ## Comments
 | __column name__ | __data type__ | __details__ |
@@ -41,6 +45,7 @@
 |body|text|not null |
 | created_at    | date   | not null |
 |updated_at   | date|not null |
+belong to a project
 
 ## likes
 | __column name__ | __data type__ | __details__ |
@@ -50,4 +55,5 @@
 | project_id      | integer |  not null, indexed, foreign key          |
 | created_at    | date   |  not null|
 |updated_at   | date|not null |
+belong to a project
 
