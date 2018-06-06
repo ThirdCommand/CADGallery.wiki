@@ -50,5 +50,8 @@
             loading: true / false
         },
         session: { currentUserId: 25 },
-        errors: {[]}
+        errors: {
+                 login: ["Incorrect username/password combination"],
+                 projectForm: ["fill in missing information"]
+        }
     }
