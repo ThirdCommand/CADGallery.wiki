@@ -2,4 +2,4 @@
  * [MVP List](https://github.com/SecondCommand/CADGallery/wiki/MVP-List)
  * [Routes](https://github.com/SecondCommand/CADGallery/wiki/Routes)
  * [Sample State](https://github.com/SecondCommand/CADGallery/wiki/Sample-State)
- * [wireframes](https://github.com/SecondCommand/CADGallery/blob/master/home.pdf)
+ * [Wireframes](https://github.com/SecondCommand/CADGallery/blob/master/home.pdf)
