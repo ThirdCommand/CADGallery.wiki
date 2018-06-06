@@ -1,4 +1,4 @@
-# Wire Frames
+# Wire Frames / Hierarchy
 
 ## Home Page
    
