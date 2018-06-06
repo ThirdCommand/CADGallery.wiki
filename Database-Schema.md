@@ -3,8 +3,8 @@
 | __column name__ | __data type__ | __details__ |
 |-------------|------------|------------|
 | id          | integer    | not null, primary key|
-| first name    | string |not null|
-| last name     | string |not null|
+| first_name    | string |not null|
+| last_name     | string |not null|
 | email         | string |not null, unique| 
 | password_digest| string|not null|
 | img_url       | string |not null|
