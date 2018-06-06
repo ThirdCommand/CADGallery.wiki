@@ -2,47 +2,47 @@
 
     {
         entities: {
-            Projects: {
+            projects: {
                 1: {
                     id: 1,
-                    img_url: "something1/picturelocation",
-                    user_id: 11,
+                    imgUrl: "something1/picturelocation",
+                    userId: 11,
                 },
                 2: {
                     id: 2,
-                    img_url: "something2/picturelocation",
-                    user_id: 11,
+                    imgUrl: "something2/picturelocation",
+                    userId: 11,
                 }
             },
-            Users: {
+            users: {
                 11: {
-                    first_name: Barney,
-                    last_name: Northrup,
-                    img_url: "something/picturelocation",
+                    firstName: Barney,
+                    lastName: Northrup,
+                    imgUrl: "something/picturelocation",
                 },
             },
             likes: {
                 1: {
                     id: 1,
-                    user_id: 11,
-                    project_id: 2,
+                    userId: 11,
+                    projectId: 2,
                 },
                 2: {
                     id: 2,
-                    user_id: 11,
-                    project_id: 1,
+                    userId: 11,
+                    projectId: 1,
                 }
             },
             comments: {
                 1: {
                     id: 1,
-                    user_id: 11,
-                    project_id: 2,
+                    userId: 11,
+                    projectId: 2,
                 },
                 2: {
                     id: 2,
-                    user_id: 11,
-                    project_id: 1,
+                    userId: 11,
+                    projectId: 1,
                 }
             },
         },
