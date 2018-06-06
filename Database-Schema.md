@@ -20,7 +20,7 @@ users have many projects, and have many likes and comments through projects
 | id          | integer    | not null, primary key|
 | user_id   | integer |not null, indexed, foreign key |
 | title      | string | not null   |
-| description         | string | not null | 
+| description         | text | not null | 
 | created_at | string| not null   |
 |updated_at   | date| not null |
 
