@@ -6,11 +6,13 @@
                 1: {
                     id: 1,
                     imgUrl: "something1/picturelocation",
+                    likeCount: 1,
                     userId: 11,
                 },
                 2: {
                     id: 2,
                     imgUrl: "something2/picturelocation",
+                    likeCount: 1,
                     userId: 11,
                 }
             },
