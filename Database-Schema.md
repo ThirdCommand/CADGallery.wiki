@@ -32,7 +32,7 @@ projects belong to a user and have many pictures, likes, and comments
 |-------------|------------|------------|
 | id          | integer    | not null, primary key|
 | img_url   | string | not null, indexed          |
-| project_id      | string |not null, indexed, foreign key |
+| project_id      | integer |not null, indexed, foreign key |
 | created_at    | date   |not null  |
 |updated_at   | date|not null |
 
