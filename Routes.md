@@ -17,10 +17,10 @@
 * DELETE /api/projects/:id - removes a project
 ### likes
 * POST /api/projects/:project_id/likes - like a project
-* DELETE /api/projects/likes - unlike a project
+* DELETE /api/likes/:id - unlike a project
 ### comments
 * POST /api/projects/:project_id/comments - add a comment
-* DELETE /api/projects/comments - delete a comment
+* DELETE /api/comments/:id - delete a comment
 ### Frontend Routes
 * /    -homepage: shows all posted projects
 * /login
