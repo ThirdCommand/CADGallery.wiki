@@ -36,7 +36,7 @@
 | __column name__ | __data type__ | __details__ |
 |-------------|------------|------------|
 | id          | integer    | not null, primary key|
-| owner_id   | integer | not null, indexed, foreign key |
+| user_id   | integer | not null, indexed, foreign key |
 | project_id      | integer | not null, indexed, foreign key|
 |body|text|not null |
 | created_at    | date   | not null |
@@ -46,7 +46,7 @@
 | __column name__ | __data type__ | __details__ |
 |-------------|------------|------------|
 | id          | integer    | not null, primary key|
-| owner_id   | integer | not null, indexed, foreign key           |
+| user_id   | integer | not null, indexed, foreign key           |
 | project_id      | integer |  not null, indexed, foreign key          |
 | created_at    | date   |  not null|
 |updated_at   | date|not null |
