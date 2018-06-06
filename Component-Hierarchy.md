@@ -1,8 +1,32 @@
 # Wire Frames / Hierarchy
 
-## Home Page
+## Functional Component Hierchy
+* Root
+    * App
+        * NavBar
+        * MainPage
+        * Search
+
+##  NavBar
+* Navbar
+    * Components
+        * SessionButtonsContainer + SessionButtons
+            * State: session
+## Projects
+* ProjectIndexContainer + ProjectIndex
+    * Route: /#/dashboard
+    * State: projects, users, likes, comments
+    * Components:
+        * ProjectIndexItem
+            * state: projects[:id], users[:id]
+
+### Home Page
    
 [![home.png](https://s26.postimg.cc/kvyg7sh61/home.png)](https://postimg.cc/image/q7dcsi38l/)
+
+## Project Show
+
+
 
 ## Project Form
 
