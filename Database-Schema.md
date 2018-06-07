@@ -31,8 +31,8 @@ projects belong to a user and have many pictures, likes, and comments
 | __column name__ | __data type__ | __details__ |
 |-------------|------------|------------|
 | id          | integer    | not null, primary key|
-| img_url   | string | not null, indexed          |
-| project_id      | integer |not null, indexed, foreign key |
+| img_url   | string | not null          |
+| project_id      | integer |not null, foreign key |
 | created_at    | date   |not null  |
 |updated_at   | date|not null |
 
