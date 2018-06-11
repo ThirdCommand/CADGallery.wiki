@@ -1,6 +1,5 @@
 Welcome to the CADGallery Wiki!
-+
-+
+[ +]
 live site: https://cadgallery.herokuapp.com/#/signin
 # CADGallery Design Documents
  * [Database-Schema](https://github.com/SecondCommand/CADGallery/wiki/Database-Schema)
